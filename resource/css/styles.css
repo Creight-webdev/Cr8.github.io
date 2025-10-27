@@ -263,12 +263,13 @@ figcaption{
 
 .banner {
     color: rgb(0, 0, 0);
-    position: relative;
-    bottom: 350px;
+    
+    bottom: 200px;
     background-image: url("../images/cccccccccc.jpg");
     background-size: cover;
-    height: 650px;
-    width: 480px;
+    height: 36rem;
+    width: 40rem;
+    overflow: hidden;
     
     
 }
