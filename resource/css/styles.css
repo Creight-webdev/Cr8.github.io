@@ -1,7 +1,7 @@
 body {
     margin: 0;
     font-family: 'Courier New', Courier, monospace;
-    user-select: none;
+    
     
 }
 #blue {
@@ -66,7 +66,7 @@ body {
     color: black;
     position: relative;
     top: 30px;
-    background-image: url("C:/Users/cooke/OneDrive/Desktop/CR8's PROJECTS/LION Project/resource/images/236a7fe564b51d260202e55345c8d490.jpg");
+    background-image: url("../images/236a7fe564b51d260202e55345c8d490.jpg");
     background-size: cover;
     height: 480px;
     justify-items: center;
@@ -110,7 +110,7 @@ body {
     border: none;
     outline: none;
     width: 100%;
-    user-select: none;
+
     
 }
 
@@ -144,7 +144,6 @@ body {
     font-size: 2rem;
     display: flex;
     margin-top: 2rem;
-    user-select: none;
     --gap: 10px;
     gap: var(--gap);
     height: 100px;
@@ -455,7 +454,7 @@ figcaption{
     color: rgb(0, 0, 0);
     position: relative;
     top: 30px;
-    background-image: url("C:/Users/cooke/OneDrive/Desktop/CR8's PROJECTS/LION Project/resource/images/236a7fe564b51d260202e55345c8d490.jpg");
+    background-image: url("../images/236a7fe564b51d260202e55345c8d490.jpg");
     background-size: cover;
     height: 480px;
     width: 637px;
@@ -483,7 +482,6 @@ figcaption{
     font-size: 2rem;
     display: flex;
     margin-top: 2rem;
-    user-select: none;
     --gap: 10px;
     gap: var(--gap);
     height: 100px;
@@ -611,7 +609,7 @@ figcaption{
     background-size: cover;
 width: 639px;
 height: 334px;
-background-image: url("C:/Users/cooke/OneDrive/Desktop/CR8's PROJECTS/LION Project/resource/images/cccccccccc.jpg");
+background-image: url("../images/1c4e1d6d1f5cddc16c9d1807f49e2b92red.jpg");
 
 }
 
@@ -631,6 +629,7 @@ background-image: url("C:/Users/cooke/OneDrive/Desktop/CR8's PROJECTS/LION Proje
    bottom: 200px;
    text-align: center;
 }
+
 }
 
 
